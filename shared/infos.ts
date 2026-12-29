@@ -7,7 +7,7 @@ export const infos = {
   ecole: 'SUPINFO',
 
   // Adresse officielle du site, en https, SANS / à la fin
-  url: 'https://geaihihault.works',
+  url: 'https://www.geaihihault.works',
   nomDuSite: 'Le nid du geai',
 
   github: 'https://github.com/FlorianBrot',
