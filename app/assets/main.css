@@ -1,0 +1,38 @@
+:root { --fond:#f7f5f2; --carte:#fff; --encre:#1d1b22; --doux:#5b5763; --bleu:#1557b0; --rose:#a8664f; --trait:#ddd7d0; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fond); color:var(--encre); font:1.05rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.page { max-width:46rem; margin:0 auto; padding:0 1rem; }
+main.page { padding-top:1.5rem; padding-bottom:3rem; }
+h1,h2,h3 { font-family:Georgia, "Times New Roman", serif; line-height:1.2; text-wrap:balance; }
+h1 { font-size:clamp(1.9rem, 6vw, 2.8rem); margin:.6rem 0 1rem; }
+h2 { margin-top:2.5rem; }
+h3 { margin:1.2rem 0 .3rem; }
+h2 a, h3 a { text-decoration:none; }
+h2 a:hover, h3 a:hover { text-decoration:underline; }
+a { color:var(--bleu); }
+a:focus-visible, input:focus-visible, textarea:focus-visible { outline:3px solid var(--rose); outline-offset:2px; }
+img { max-width:100%; height:auto; }
+.chapo { font-size:1.2rem; }
+.signature, .ariane, .pied { color:var(--doux); font-size:.95rem; }
+.evitement { position:absolute; left:-999px; }
+.evitement:focus { left:1rem; top:1rem; background:var(--carte); padding:.5rem; }
+.entete { background:var(--carte); }
+.entete-ligne { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem 1rem; padding-top:.8rem; padding-bottom:.8rem; }
+.marque { display:flex; align-items:center; gap:.5rem; font-weight:700; color:var(--encre); text-decoration:none; }
+.entete ul, .pied ul, .ariane ol { display:flex; flex-wrap:wrap; gap:.3rem 1rem; list-style:none; margin:0; padding:0; }
+/* Signature visuelle : les barres bleues de l'aile du geai */
+.plumage { height:8px; background:repeating-linear-gradient(105deg, #2f8fe0 0 14px, #14233d 14px 19px, #bfe0ff 19px 25px, #14233d 25px 30px); }
+.ariane li + li::before { content:"›"; margin-right:1rem; }
+.cartes { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(15rem, 1fr)); gap:1rem; }
+.cartes li, .resultat, .projet { background:var(--carte); border:1px solid var(--trait); border-radius:10px; padding:0 1.1rem; }
+.projet { padding-bottom:.5rem; margin-top:1.5rem; }
+.liste { list-style:none; padding:0; }
+.liste li { border-bottom:1px solid var(--trait); padding-bottom:.5rem; }
+.portrait { border-radius:50%; width:12rem; }
+.formulaire label { display:block; font-weight:600; margin-top:1rem; }
+.formulaire input, .formulaire textarea { width:100%; font:inherit; padding:.6rem; border:1px solid var(--doux); border-radius:6px; }
+.formulaire p { margin:.2rem 0; font-size:.9rem; color:var(--doux); }
+.resultat { display:flex; flex-direction:column; padding:1rem 1.1rem; overflow-wrap:anywhere; }
+.resultat-url { font-size:.85rem; color:var(--doux); }
+.resultat-titre { font-size:1.25rem; color:#1a0dab; }
+.pied { border-top:1px solid var(--trait); padding:1.5rem 0; }
