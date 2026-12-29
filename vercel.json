@@ -1,0 +1,11 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "ton-projet.vercel.app" }],
+      "destination": "https://geaihihault.works/:path*",
+      "statusCode": 301
+    }
+  ]
+}
