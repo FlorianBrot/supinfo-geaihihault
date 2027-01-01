@@ -2,14 +2,13 @@ import { queryCollection } from '@nuxt/content/server'
 import { infos } from '#shared/infos'
 import { enLigne } from '#shared/pages'
 
-// Mets à jour la date quand tu modifies réellement une page
 const pages: Record<string, string> = {
-  '/': '2026-12-29',
-  '/a-propos': '2026-12-29',
-  '/projets': '2026-12-29',
-  '/outil': '2026-12-29',
-  '/journal': '2026-12-29',
-  '/mentions-legales': '2026-12-29',
+  '/': '2026-12-31',
+  '/a-propos': '2027-01-01',
+  '/projets': '2026-12-31',
+  '/outil': '2026-12-31',
+  '/journal': '2027-01-01',
+  '/mentions-legales': '2026-12-31',
 }
 
 export default defineEventHandler(async (event) => {

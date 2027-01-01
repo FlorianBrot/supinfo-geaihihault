@@ -17,7 +17,7 @@ useSeoPage({
   <h2>Éditeur du site</h2>
   <p>{{ nomComplet }}, étudiant à {{ infos.ecole }}, {{ infos.ville }}. Contact : <a :href="`mailto:${infos.email}`">{{ infos.email }}</a>. Directeur de la publication : {{ nomComplet }}.</p>
   <h2>Hébergeur</h2>
-  <p>Vercel Inc. [À COMPLÉTER : adresse postale et contact à recopier depuis les mentions officielles sur vercel.com]</p>
+  <p>Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis. Contact : <a href="mailto:privacy@vercel.com">privacy@vercel.com</a>.</p>
   <h2>Données personnelles</h2>
   <p>Ce site utilise Vercel Web Analytics, une mesure d’audience sans cookies. Le texte saisi dans l’outil d’aperçu reste dans ton navigateur.</p>
   <p>Si les commentaires sont affichés sous un article, ils sont fournis par Giscus et stockés sur GitHub.</p>
