@@ -33,7 +33,7 @@ useSeoPage({
         <p>Un outil gratuit pour vérifier la longueur de ton titre et de ta description.</p>
       </li>
       <li v-if="enLigne('/projets')">
-        <h3><NuxtLink to="/projets">Mes projets web</NuxtLink></h3>
+        <h3><NuxtLink to="/projets">Mes projets</NuxtLink></h3>
         <p>Ce que j’ai développé, avec le besoin, la solution et les technologies.</p>
       </li>
       <li v-if="enLigne('/a-propos')">

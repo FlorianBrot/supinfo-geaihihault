@@ -1,4 +1,3 @@
-// Liste les informations qu'il reste à remplir
 import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 
