@@ -15,9 +15,9 @@ const projets = [
   },
   {
     nom: 'demon contest',
-    image: 'demon_contest.png',
-    besoin: 'Créer une solution applicative pour remettre le jeu de la taupe de ravensburger au gout du jour sur ordinateur.',
-    solution: 'Un jeu lancable sur ordinateur avec une toute nouvelle DA et différents mode de jeu.',
+    image: '/images/demon_contest.webp',
+    besoin: 'Créer une solution applicative pour remettre le jeu de la taupe de ravensburger au goût du jour sur ordinateur.',
+    solution: 'Un jeu lançable sur ordinateur avec une toute nouvelle direction artistique et différents modes de jeu.',
     technos: 'Python, Pygame-ce, firebase',
     lien: `${infos.github}/supinfo-geaihihault`,
   },
@@ -38,7 +38,7 @@ useSeoPage({
 
   <article v-for="p in projets" :key="p.nom" class="projet">
     <h2>{{ p.nom }}</h2>
-    <img v-if="p.image" :src="p.image" :alt="`Capture d’écran de ${p.nom}`" width="640" height="360" loading="lazy" decoding="async">
+    <img v-if="p.image" :src="p.image" :alt="`Capture d’écran de ${p.nom}`" width="640" height="508" loading="lazy" decoding="async">
     <h3>Le besoin</h3>
     <p>{{ p.besoin }}</p>
     <h3>La solution</h3>
